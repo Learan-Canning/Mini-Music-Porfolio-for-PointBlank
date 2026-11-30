@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A small music portfolio sharing what I'm learning and making for Point Blank."
+    />
+    <meta name="theme-color" content="#111512" />
+    <title>A little space for sound — Point Blank portfolio</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body class="min-h-screen bg-ink text-paper antialiased">
+    <main class="splash relative flex min-h-screen items-center justify-center overflow-hidden px-6 py-16">
+      <div class="splash__glow" aria-hidden="true"></div>
+      <div class="relative z-10 mx-auto flex w-full max-w-3xl flex-col items-center text-center">
+        <p class="mb-10 text-xs font-semibold uppercase tracking-[0.32em] text-lime">
+          A work in progress · Made for Point Blank
+        </p>
+
+        <div class="pulse-mark mb-9" aria-hidden="true">
+          <div class="pulse-mark__ring pulse-mark__ring--outer"></div>
+          <div class="pulse-mark__ring pulse-mark__ring--inner"></div>
+          <div class="pulse-mark__disc">
+            <svg viewBox="0 0 48 48" fill="none" role="presentation">
+              <path
+                d="M29 9v23.5a7 7 0 1 1-3-5.74V15l17-4v18.5a7 7 0 1 1-3-5.74V7l-11 2Z"
+                fill="currentColor"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <h1 class="max-w-2xl font-display text-5xl font-semibold leading-[0.98] tracking-[-0.06em] sm:text-7xl">
+          A little space<br class="hidden sm:block" /> for sound.
+        </h1>
+        <p class="mt-7 max-w-lg text-base leading-7 text-paper/70 sm:text-lg">
+          A mini portfolio sharing what I’m learning, what I’m listening to, and the tracks I’m making as I apply to Point Blank.
+        </p>
+
+        <a
+          class="tune-button mt-10 inline-flex items-center gap-3 rounded-full bg-lime px-7 py-4 font-semibold text-ink transition hover:-translate-y-0.5 hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-lime"
+          href="/portfolio.html"
+        >
+          Tune in
+          <span aria-hidden="true">↗</span>
+        </a>
+
+        <p class="mt-12 text-xs uppercase tracking-[0.2em] text-paper/40">
+          Listen close · Stay curious
+        </p>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

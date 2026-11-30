@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Listen to my first tracks and explore what I'm learning along the way."
+    />
+    <meta name="theme-color" content="#111512" />
+    <title>My listening room — Point Blank portfolio</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body class="min-h-screen bg-ink text-paper antialiased">
+    <header class="site-header px-6 py-5 sm:px-10">
+      <a class="brand inline-flex items-center gap-3" href="/" aria-label="Back to the splash page">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M14 3v12.1a3.6 3.6 0 1 1-2-3.23V6.2l8-1.9v8.8a3.6 3.6 0 1 1-2-3.23V3.9L14 5V3Z" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="text-sm font-semibold tracking-wide">A little space for sound</span>
+      </a>
+      <a class="tune-out text-sm font-medium text-paper/65 transition hover:text-lime" href="/">
+        Tune out <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="intro-section mx-auto grid max-w-6xl gap-12 px-6 pb-24 pt-16 sm:px-10 md:grid-cols-[0.8fr_1.2fr] md:items-center md:gap-20 md:pt-24">
+        <div class="intro-video media-slot mx-auto w-full max-w-xs md:max-w-none">
+          <!-- Add a video file under public/media and put its path in data-media-src. -->
+          <video class="intro-video__player" data-media-src="" controls playsinline preload="metadata" hidden aria-label="Video introduction"></video>
+          <div class="intro-video__placeholder" data-media-placeholder>
+            <span class="intro-video__note" aria-hidden="true">♪</span>
+            <span class="intro-video__label">A quick hello</span>
+            <span class="intro-video__hint">My video intro will live here</span>
+          </div>
+          <span class="intro-video__orbit" aria-hidden="true"></span>
+        </div>
+
+        <div>
+          <p class="eyebrow mb-5">The person behind the sounds</p>
+          <h1 class="font-display text-4xl font-semibold leading-tight tracking-[-0.05em] sm:text-6xl">
+            Hi, I’m learning<br class="hidden sm:block" /> to make music.
+          </h1>
+          <p class="mt-6 max-w-xl text-base leading-8 text-paper/65 sm:text-lg">
+            This is my little corner to share the tracks I’m making, the ideas I’m exploring, and what I learn along the way. I’m just getting started—and that’s part of the story.
+          </p>
+          <a class="text-link mt-7 inline-flex items-center gap-2 text-sm font-semibold" href="#first-track">
+            Head to the music <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="first-track" class="track-section border-y border-white/10 bg-white/[0.025] px-6 py-20 sm:px-10 sm:py-28">
+        <div class="mx-auto grid max-w-6xl gap-10 md:grid-cols-[0.7fr_1.3fr] md:items-end">
+          <div>
+            <p class="eyebrow mb-4">01 / First track</p>
+            <h2 class="font-display text-4xl font-semibold tracking-[-0.05em] sm:text-5xl">Press play.</h2>
+          </div>
+          <div class="track-card">
+            <div class="track-card__art" aria-hidden="true">
+              <span>01</span>
+              <span class="track-card__wave">〰</span>
+            </div>
+            <div class="track-card__details">
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-lime">The first one</p>
+              <h3 class="mt-2 font-display text-2xl font-semibold tracking-tight">A track in progress</h3>
+              <p class="mt-2 text-sm leading-6 text-paper/55">A first attempt, a lot of listening, and plenty more to learn.</p>
+              <div class="media-slot mt-6">
+                <!-- Add your audio file under public/media and put its path in data-media-src. -->
+                <audio class="track-player" data-media-src="" controls preload="metadata" hidden aria-label="Play my first track"></audio>
+                <p class="media-placeholder text-sm text-paper/45" data-media-placeholder>
+                  Your playable track will appear here when you add the audio file.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="process-section mx-auto max-w-6xl px-6 py-20 sm:px-10 sm:py-28">
+        <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+          <div>
+            <p class="eyebrow mb-4">02 / Behind the track</p>
+            <h2 class="font-display text-4xl font-semibold tracking-[-0.05em] sm:text-5xl">Learning by doing.</h2>
+          </div>
+          <p class="max-w-md text-sm leading-7 text-paper/55">
+            Little snapshots from the process. I’ll share what I tried, what clicked, and what I want to explore next.
+          </p>
+        </div>
+
+        <div class="process-grid mt-12 grid gap-5 md:grid-cols-2">
+          <article class="process-card process-card--one">
+            <div class="process-card__image">
+              <span class="process-card__placeholder">Screenshot 01</span>
+              <span class="process-card__number">01</span>
+            </div>
+            <div class="pt-5">
+              <h3 class="font-display text-xl font-semibold">Finding the groove</h3>
+              <p class="mt-2 text-sm leading-6 text-paper/55">Add a screenshot and a note about the first thing you experimented with.</p>
+            </div>
+          </article>
+          <article class="process-card process-card--two">
+            <div class="process-card__image">
+              <span class="process-card__placeholder">Screenshot 02</span>
+              <span class="process-card__number">02</span>
+            </div>
+            <div class="pt-5">
+              <h3 class="font-display text-xl font-semibold">Building the sound</h3>
+              <p class="mt-2 text-sm leading-6 text-paper/55">Show a moment from your project and explain what you’re learning from it.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="outro-section border-t border-white/10 px-6 py-20 sm:px-10 sm:py-28">
+        <div class="mx-auto grid max-w-6xl gap-10 md:grid-cols-[1.2fr_0.8fr] md:items-center">
+          <div>
+            <p class="eyebrow mb-4">03 / What’s next</p>
+            <h2 class="max-w-2xl font-display text-4xl font-semibold leading-tight tracking-[-0.05em] sm:text-6xl">
+              This is only<br />the first track.
+            </h2>
+            <p class="mt-6 max-w-xl text-base leading-8 text-paper/60">
+              I made this space to document where I am now—and where music might take me next. I’m excited to keep learning, experimenting, and finding my sound at Point Blank.
+            </p>
+          </div>
+          <div class="outro-mark" aria-hidden="true">
+            <span class="outro-mark__ring"></span>
+            <span class="outro-mark__center">♪</span>
+            <span class="outro-mark__caption">Keep listening</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer flex flex-col gap-4 border-t border-white/10 px-6 py-7 text-xs text-paper/45 sm:flex-row sm:items-center sm:justify-between sm:px-10">
+      <p>Made while learning. For Point Blank.</p>
+      <a class="tune-out transition hover:text-lime" href="/">Tune out <span aria-hidden="true">↗</span></a>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
